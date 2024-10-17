@@ -16,7 +16,7 @@ Starting gear also specifies if the NPC is a baby, so baby NPCs have different g
 * "race": STRING - (PLAINS/SAVANNA/DESERT/BADLANDS/ARTIC/JUNGLE/TAIGA/CHERRY) 
 * "is_child": BOOLEAN - (true/false) 
 * "inventory": List of Items
-* "armors": List of Equipment Slots and Items
+* "armors": Optional List of Equipment Slots and Items
 
 ### Example File:
 
