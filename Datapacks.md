@@ -20,6 +20,8 @@ Starting gear also specifies if the NPC is a baby, so baby NPCs have different g
 
 ### Example File:
 
+The following file modifies an adult Plains Roamer to have starting tools and iron armor on spawn.
+
 [plains_roamer_example.json](https://github.com/user-attachments/files/17416066/plains_roamer_example.json)
 
 ![plains_roamer_example](https://github.com/user-attachments/assets/b3d5de29-977c-4090-b226-76cd73fedae4)
