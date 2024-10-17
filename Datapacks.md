@@ -1,5 +1,3 @@
-# **Datapack Support**
-
 ## **Modifying Starting Gear**
 
 Roamers, Bandits, and Player Descendants can have their starting gear modified through files!
